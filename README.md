@@ -2,7 +2,7 @@
 In short, this is but the mods I use for the streamthrough in Morrowind
 
 
-This modlist is the baseline: https://modding-openmw.com/lists/expanded-vanilla/
+This modlist is the baseline: https://modding-openmw.com/lists/expanded-vanilla/ (Version 8.4.22)
 
 In addition, I have included these mods ontop of this:
 
