@@ -3,6 +3,7 @@ In short, this is but the mods I use for the streamthrough in Morrowind
 
 
 This modlist is the baseline: https://modding-openmw.com/lists/expanded-vanilla/ (Version 8.4.22)
+- This will be updated to TR Poison Song & whatever else may come for the streamthrough
 
 In addition, I have included these mods ontop of this:
 
